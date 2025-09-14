@@ -12,8 +12,9 @@ body {
     padding: 0;
     font-size: 100%;
     line-height: 1.5;
-    color: #555;
-    font-family: 'Nunito Sans', sans-serif
+    color: #e0e0e0;
+    font-family: 'Nunito Sans', sans-serif;
+    background: linear-gradient(135deg, #232526 0%, #0f2027 100%);
 }
 
 article,
@@ -4847,12 +4848,16 @@ a img {
     color: #fff;
     position: absolute;
     font-family: 'Rubik', sans-serif;
-    width: 80%;
+    width: 90%;
     top: 50%;
     left: 50%;
     margin: 0 auto;
     -webkit-transform: translate(-50%, -50%);
-    transform: translate(-50%, -50%)
+    transform: translate(-50%, -50%);
+    background: rgba(20, 136, 204, 0.85);
+    border-radius: 20px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.5);
+    padding: 30px 10px;
 }
 
 .header .site-title {
@@ -5103,16 +5108,12 @@ a img {
 }
 
 .footer {
-    background: #1488CC;
-    /* fallback for old browsers */
-    background: -webkit-linear-gradient(to right, #2B32B2, #1488CC);
-    /* Chrome 10-25, Safari 5.1-6 */
-    background: linear-gradient(to right, #2B32B2, #1488CC);
-    /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
-    padding: 10px 0;
+    background: linear-gradient(90deg, #232526 0%, #1488CC 100%);
+    padding: 20px 0;
     margin-top: 100px;
     text-align: center;
-    color: #fff
+    color: #fff;
+    box-shadow: 0 -2px 12px rgba(0,0,0,0.2);
 }
 
 .footer .love {
@@ -5123,4 +5124,50 @@ a img {
     text-decoration: none;
     margin: 0;
     color: #fff
+}
+
+@media only screen and (max-width: 900px) {
+    .header {
+        width: 98%;
+        padding: 20px 5px;
+    }
+    #about, #projects {
+        width: 98%;
+        padding: 10px;
+    }
+}
+@media only screen and (max-width: 600px) {
+    .header {
+        font-size: 1rem;
+        padding: 10px 2px;
+    }
+    .header .site-title {
+        font-size: 2rem;
+    }
+    .header .site-description {
+        font-size: 1.2rem;
+    }
+    .header-links .link {
+        font-size: 1rem;
+        margin: 5px;
+    }
+    .header-icons .icon {
+        width: 30px;
+        height: 30px;
+        font-size: 30px;
+        padding: 5px;
+    }
+    #about, #projects {
+        width: 100%;
+        padding: 5px;
+    }
+    .user {
+        font-size: 2rem;
+        flex-direction: column;
+        align-items: center;
+    }
+    .user-details > div {
+        width: 100% !important;
+        margin-bottom: 20px;
+    }
 }
